@@ -1495,7 +1495,7 @@
             "id": 268352700,
             "language": "C",
             "license": "Zlib",
-            "last_commit": "2026-11-27T22:22:07Z",
+            "last_commit": "2026-11-27T22:44:41Z",
             "open_issues": 16,
             "owner": "multitheftauto",
             "repo": "amx",
@@ -1814,7 +1814,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:37:53.351Z",
+    "last_updated": "2026-11-28T21:39:20.306Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of free/opensource MTA:SA resources.",
