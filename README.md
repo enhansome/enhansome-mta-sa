@@ -31,7 +31,7 @@ To add any resource just create a pull request. If you are adding a resource, it
 
 * [mta-add-models](https://github.com/Fernando-A-Rocha/mta-add-models) ⭐ 83 | 🐛 3 | 🌐 Lua | 📅 2026-08-26 - easy loading of new models, custom editor to place new objects.
 * [mtasa-chat2](https://github.com/nrzull/mtasa-chat2) ⚠️ Archived - CEF implementation of MTA:SA chat with some new features.
-* [gradmin](https://github.com/rifleh700/gradmin) ⭐ 11 | 🐛 1 | 🌐 Lua | 📅 2021-07-10 - Alternative admin panel for MTA:SA.
+* [gradmin](https://github.com/rifleh700/gradmin) ⭐ 12 | 🐛 1 | 🌐 Lua | 📅 2021-07-10 - Alternative admin panel for MTA:SA.
 * [aibots](https://github.com/DimDey/aibots) ⭐ 6 | 🐛 0 | 🌐 Lua | 📅 2020-11-15 - A resource for manipulating and creating an artificial player who can shoot, chase or search for his target.
 * [lockpick](https://github.com/httpRick/lockpick) ⭐ 5 | 🐛 0 | 🌐 Lua | 📅 2021-10-13 - Lockpicking mechanics like from other games.
 * [mta-cl\_performance](https://github.com/jmcdutra/mta-cl_performance) ⭐ 5 | 🐛 0 | 🌐 Lua | 📅 2021-12-13 - performance monitor similar to FiveM.
@@ -106,7 +106,7 @@ To add any resource just create a pull request. If you are adding a resource, it
 
 ## Lua
 
-* [lume](https://github.com/rxi/lume) ⭐ 1,250 | 🐛 23 | 🌐 Lua | 📅 2023-11-19 - Lua functions geared towards gamedev.
+* [lume](https://github.com/rxi/lume) ⭐ 1,248 | 🐛 23 | 🌐 Lua | 📅 2023-11-19 - Lua functions geared towards gamedev.
 * [batteries](https://github.com/1bardesign/batteries) ⭐ 437 | 🐛 3 | 🌐 Lua | 📅 2026-09-17 - Reusable dependencies for games made with lua.
 * [lua-class](https://github.com/misterquestions/lua-class) ⭐ 22 | 🐛 0 | 🌐 Lua | 📅 2022-02-18 - A library to add support for OOP on Lua with a really nice and elegant style.
 
@@ -131,4 +131,4 @@ To add any resource just create a pull request. If you are adding a resource, it
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._

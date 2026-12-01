@@ -82,7 +82,7 @@
             "open_issues": 1,
             "owner": "rifleh700",
             "repo": "gradmin",
-            "stars": 11,
+            "stars": 12,
             "topics": [
               "admin",
               "lua",
@@ -1418,7 +1418,7 @@
             "open_issues": 23,
             "owner": "rxi",
             "repo": "lume",
-            "stars": 1250,
+            "stars": 1248,
             "topics": []
           },
           "first_seen": "2026-08-28T23:31:16.305Z"
@@ -1814,7 +1814,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T21:39:27.926Z",
+    "last_updated": "2026-12-01T04:35:55.337Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of free/opensource MTA:SA resources.",
